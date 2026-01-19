@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Section */
+.left-section {
+    flex: 1;
+    background: linear-gradient(180deg, #2f66ff, #1b47c8);
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;   
+    overflow: visible;
+}
+
+.left-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.left-section p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.help-img {
+    position: absolute;
+    bottom: 250px;
+    left: 400px;
+
+    width: 300px;        
+    height: auto;
+
+    z-index: 10;          
+}
+/* Right Section */
+.right-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.login-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Role buttons */
+.role {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.role button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+}
+
+.role .active {
+    background: #2f66ff;
+    color: white;
+    border: none;
+}
+
+/* Inputs */
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* Links */
+.forgot {
+    font-size: 12px;
+    text-decoration: none;
+    color: #2f66ff;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2f66ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.signup {
+    text-align: center;
+    font-size: 13px;
+    margin: 15px 0;
+}
+
+.signup a {
+    color: #2f66ff;
+    text-decoration: none;
+}
+
+.divider {
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    margin: 10px 0;
+}
+
+/* Google Button */
+.google-btn {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.google-btn img {
+    width: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .left-section {
+        height: 40vh;
+    }
+}
+/* IMAGE LAYER CONTAINER */
+.image-layer {
+    position: relative;
+    margin-top: 50px;
+    height: 350px;
+}
+
+/* Main cards image */
+.img-cards {
+    width: 369px;
+    position: absolute;
+    left: 0;
+    top: 40px;
+    bottom: 0;
+}
+
+/* Search folder image */
+.img-search {
+    width: 180px;
+    position: absolute;
+    left: -20px;
+    top: -50px;
+}
+
+/* Coding (PHP / JS) image */
+.img-coding {
+    width: 185px;
+    position: absolute;
+    left: 440px;
+    bottom: -50px;
+}
+
+/* Search files image */
+.img-files {
+    width: 175px;
+    position: absolute;
+    right: -50px;
+    bottom: 200px;
+}
